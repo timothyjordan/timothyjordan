@@ -27,6 +27,9 @@ jobs:
         with:
           node-version: "22"
 
+      - name: Run updater tests
+        run: node --test 'scripts/*.test.mjs'
+
       - name: Sync recent posts from timothyjordan.com/blog.md
         run: node scripts/update-recent-posts.mjs
 
