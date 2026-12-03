@@ -5,6 +5,7 @@ Developer experience and open source leader working at the intersection of engin
 #### Building
 - [**a14y**](https://github.com/timothyjordan/a14y): Open specification, CLI, and Chrome extension for measuring and improving how well AI agents can read websites.
 - [**cloudtracer**](https://github.com/timothyjordan/cloudtracer): Scan a website to identify its cloud providers (DNS, CDN, hosting, TLS, email, and third-party services).
+- [**reporig**](https://github.com/timothyjordan/reporig): Rig a repo for AI coding agents and contributors with zero-trust workflow rules, curated skills, and tiered AGENTS.md context.
 
 #### Recent writing
 <!-- RECENT_POSTS:START -->
