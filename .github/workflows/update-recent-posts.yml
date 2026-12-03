@@ -1,0 +1,63 @@
+name: Update recent writing
+
+on:
+  schedule:
+    # Run daily at 14:17 UTC
+    - cron: "17 14 * * *"
+  repository_dispatch:
+    types: [update-recent-writing]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-recent-writing
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run updater tests
+        run: node --test 'scripts/*.test.mjs'
+
+      - name: Sync recent posts from timothyjordan.com/blog.md
+        run: node scripts/update-recent-posts.mjs
+
+      - name: Commit and push if changed (or keep schedule alive)
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if ! git diff --quiet README.md; then
+            git add README.md
+            git commit -m "chore: update recent writing from timothyjordan.com"
+            git push
+            exit 0
+          fi
+
+          # GitHub disables scheduled workflows after 60 days of repo inactivity.
+          # Push an empty keepalive commit once the last commit is >50 days old.
+          if [ "$EVENT_NAME" = "schedule" ]; then
+            last_commit=$(git log -1 --format=%ct)
+            now=$(date +%s)
+            age=$((now - last_commit))
+            if [ "$age" -ge 4320000 ]; then
+              git commit --allow-empty -m "chore: keep scheduled workflow active"
+              git push
+              exit 0
+            fi
+          fi
+
+          echo "No changes to commit."
