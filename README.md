@@ -9,11 +9,11 @@ Developer experience and open source leader working at the intersection of engin
 
 #### Recent writing
 <!-- RECENT_POSTS:START -->
+- [The web spent 2026 arguing about llms.txt. Meanwhile, 65 top sites shipped live Markdown (and 127 discovery files turned out to be fake).](https://timothyjordan.com/blog/2026/12/13/q4-2026-agent-readability-trends) (*Dec 13, 2026*)
 - [llms.txt saves an agent real tokens, but it won't read it unless you ask](https://timothyjordan.com/blog/2026/07/01/llms-txt-linking) (*Jul 1, 2026*)
 - [The State of Agent Readability on the Web](https://timothyjordan.com/blog/2026/06/25/state-of-agent-readability) (*Jun 25, 2026*)
 - [Which agent-readiness features actually pay off](https://timothyjordan.com/blog/2026/06/25/per-feature-ablation) (*Jun 25, 2026*)
 - [The Ghost of PageRank: AI Spam Will Backfire](https://timothyjordan.com/blog/2026/05/26/ai-spam-will-backfire) (*May 26, 2026*)
-- [Raising an a14y score from 37 to 89 halved an AI agent's token use](https://timothyjordan.com/blog/2026/05/16/raising-a14y-score-halved-token-use) (*May 16, 2026*)
 <!-- RECENT_POSTS:END -->
 
 More at [timothyjordan.com/blog](https://timothyjordan.com/blog/).
