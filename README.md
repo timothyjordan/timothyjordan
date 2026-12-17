@@ -4,8 +4,12 @@ Developer experience and open source leader working at the intersection of engin
 
 #### Building
 - [**a14y**](https://github.com/timothyjordan/a14y): Open specification, CLI, and Chrome extension for measuring and improving how well AI agents can read websites.
+- [**aistacks**](https://github.com/timothyjordan/aistacks): Open-source, agent-readable directory of cloud building blocks for AI agents.
+- [**auditmycode**](https://github.com/timothyjordan/auditmycode): Multi-stage, multi-agent skill for evidence-backed codebase audits, with optional autonomous green-PR remediation.
 - [**cloudtracer**](https://github.com/timothyjordan/cloudtracer): Scan a website to identify its cloud providers (DNS, CDN, hosting, TLS, email, and third-party services).
+- [**ghostrail**](https://github.com/timothyjordan/ghostrail): Open-source software factory for coding agents with config-driven loops, pluggable isolation backends, and a human merge gate.
 - [**reporig**](https://github.com/timothyjordan/reporig): Rig a repo for AI coding agents and contributors with zero-trust workflow rules, curated skills, and tiered AGENTS.md context.
+- [**testbotpro**](https://github.com/timothyjordan/testbotpro): Keyless adversarial testing agent that writes unit, property, and E2E tests from specs in a clean subagent to catch bugs your coding agent's tests miss.
 
 #### Recent writing
 <!-- RECENT_POSTS:START -->
